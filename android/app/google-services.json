@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "804020303133",
+    "project_id": "cart-syria",
+    "storage_bucket": "cart-syria.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804020303133:android:fdec76574692d23b02ddf4",
+        "android_client_info": {
+          "package_name": "com.cartsyria.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "804020303133-im2if062oqs5s5v12rnapnc5sdvq4lho.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cartsyria.app",
+            "certificate_hash": "5f43b3b4b6c8b987cf25b421f60847c0c1072376"
+          }
+        },
+        {
+          "client_id": "804020303133-d0sd80i1ngnb16jv4let45fp2kptci49.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZpehcmcuCLlju9Z1nNWWv-Em2zWpRr7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "804020303133-d0sd80i1ngnb16jv4let45fp2kptci49.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "804020303133-44gnue9b57o9di43li5samo5i0fvji3g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.cartsyria.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804020303133:android:fed57e984f269f4d02ddf4",
+        "android_client_info": {
+          "package_name": "com.cartsyriaseller.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "804020303133-nf13q9evo0ma8pdn8v6q4jfesltsdmr1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cartsyriaseller.app",
+            "certificate_hash": "7bf183b10d1dfec39cb5f3833ad2acf0c173a559"
+          }
+        },
+        {
+          "client_id": "804020303133-d0sd80i1ngnb16jv4let45fp2kptci49.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZpehcmcuCLlju9Z1nNWWv-Em2zWpRr7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "804020303133-d0sd80i1ngnb16jv4let45fp2kptci49.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "804020303133-44gnue9b57o9di43li5samo5i0fvji3g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.cartsyria.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

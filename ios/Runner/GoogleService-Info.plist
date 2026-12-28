@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>804020303133-mnd4c375476uoe8i596h088ujhh5ijn7.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.804020303133-mnd4c375476uoe8i596h088ujhh5ijn7</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>804020303133-im2if062oqs5s5v12rnapnc5sdvq4lho.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBpnQO8BlJLG0eD4y5qruc1FmsjX9Nvtxs</string>
+	<key>GCM_SENDER_ID</key>
+	<string>804020303133</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.cartsyriaseller.app</string>
+	<key>PROJECT_ID</key>
+	<string>cart-syria</string>
+	<key>STORAGE_BUCKET</key>
+	<string>cart-syria.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:804020303133:ios:bf4b9235d2e9bca902ddf4</string>
+</dict>
+</plist>
