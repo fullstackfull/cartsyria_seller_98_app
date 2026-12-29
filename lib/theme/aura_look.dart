@@ -93,7 +93,7 @@ class AuraPalette {
     ],
     series: <Color>[
       Color(0xFF2661A9),
-      Color(0xFFED6A1D),
+      Color(0xFFE96616),
       Color(0xFF008A6D),
       Color(0xFF7356CE),
       Color(0xFF807900),

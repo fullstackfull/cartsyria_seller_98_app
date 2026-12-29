@@ -29,7 +29,7 @@
     ],
     "colours": [
         ["#2661a9","charts.day.0"],
-        ["#ed6a1d","charts.day.1"],
+        ["#e96616","charts.day.1"],
         ["#008a6d","charts.day.2"],
         ["#7356ce","charts.day.3"],
         ["#807900","charts.day.4"],
@@ -49,6 +49,7 @@
         ["#86d3b5","roles.dark.success"],
         ["#1c2c40","roles.dark.surface_alt"],
         ["#f2c464","roles.dark.warning"],
+        ["#ed6a1d","roles.light.accent"],
         ["#d6dee8","roles.light.border"],
         ["#b01f3c","roles.light.error"],
         ["#ffffff","roles.light.glass_tint"],
